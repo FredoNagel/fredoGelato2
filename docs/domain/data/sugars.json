@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "status": "draft_pending_confirmation",
+  "notebookId": "f2ece1f6-b7a8-4624-a499-254beab48a40",
+  "coefficientBasis": "relative value per gram of contributing material unless notes say otherwise",
+  "entries": [
+    {
+      "id": "sucrose",
+      "name": "Saccarose",
+      "aliases": ["sucrose", "white sugar", "saccarhose"],
+      "sugarPercent": 100,
+      "pacPerGram": 1.0,
+      "podPerGram": 1.0,
+      "engineReady": true,
+      "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 18, "location": "PAC and POD Value"},
+      "notes": "Source spelling varies between Saccarose and Saccarhose."
+    },
+    {
+      "id": "caramel",
+      "name": "Caramel",
+      "aliases": ["caramel powder"],
+      "sugarPercent": 100,
+      "pacPerGram": 1.4,
+      "podPerGram": 1.1,
+      "engineReady": true,
+      "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 18, "location": "PAC and POD Value"},
+      "notes": "Recommended 150–200 g/kg at Part 1 p. 12."
+    },
+    {
+      "id": "dextrose",
+      "name": "Dextrose",
+      "aliases": [],
+      "sugarPercent": 100,
+      "pacPerGram": 1.85,
+      "podPerGram": 0.7,
+      "engineReady": true,
+      "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 18, "location": "PAC and POD Value"},
+      "notes": "Used to finish remaining PAC in the worked balancing sequence."
+    },
+    {
+      "id": "fructose",
+      "name": "Fructose",
+      "aliases": ["fruit sugar"],
+      "sugarPercent": 100,
+      "pacPerGram": 1.85,
+      "podPerGram": 1.3,
+      "engineReady": true,
+      "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 18, "location": "PAC and POD Value"},
+      "notes": "Fruit PAC examples apply this coefficient to the source's stated fruit-sugar percentage."
+    },
+    {
+      "id": "lactose",
+      "name": "Lactose",
+      "aliases": ["invisible sugar"],
+      "sugarPercent": 100,
+      "pacPerGram": 1.0,
+      "podPerGram": 0.1,
+      "engineReady": true,
+      "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 18, "location": "PAC and POD Value"},
+      "notes": "Calculated from dairy composition and subtracted from target PAC before added sugars."
+    },
+    {
+      "id": "glucose-syrup-dry-38-42-de",
+      "name": "Glucose syrup dry 38–42 DE",
+      "aliases": ["glucose syrup 38-42 DE"],
+      "sugarPercent": 100,
+      "pacPerGram": 0.7,
+      "podPerGram": 0.3,
+      "engineReady": true,
+      "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 18, "location": "PAC and POD Value"},
+      "notes": "Values apply to the dry product in the master table. Part 1 p. 13 says glucose syrups can be liquid or dehydrated; liquid products require their own composition."
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "aliases": ["natural invert sugar"],
+      "sugarPercent": 80,
+      "pacPerGram": 1.5,
+      "podPerGram": 1.2,
+      "engineReady": false,
+      "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 18, "location": "PAC and POD Value"},
+      "notes": "Part 1 p. 13 describes 40% glucose, 40% fructose, 20% water. Confirm whether PAC/POD applies per gram of honey or per gram of its sugar solids; worked examples use per gram of honey."
+    },
+    {
+      "id": "brown-sugar",
+      "name": "Brown sugar",
+      "aliases": [],
+      "sugarPercent": null,
+      "pacPerGram": 1.0,
+      "podPerGram": null,
+      "engineReady": false,
+      "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 40, "location": "Brown sugar / Salted Caramel example"},
+      "notes": "PAC is used in the example; composition and POD were not reported."
+    },
+    {
+      "id": "invert-sugar",
+      "name": "Inverted sugar",
+      "aliases": ["invert sugar"],
+      "sugarPercent": null,
+      "pacPerGram": 1.85,
+      "podPerGram": null,
+      "engineReady": false,
+      "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 12, "location": "Sucrose notice"},
+      "notes": "Only the change of PAC from 1 to 1.85 after inversion was reported."
+    },
+    {
+      "id": "coconut-sugar",
+      "name": "Coconut sugar",
+      "aliases": [],
+      "sugarPercent": 100,
+      "pacPerGram": 1.3,
+      "podPerGram": 1.1,
+      "engineReady": false,
+      "citation": {"source": "Gelato_Book_Part_2.pdf", "page": 133, "location": "PAC e POD Value"},
+      "notes": "NotebookLM reported this from an image-only source; manually verify the visual table."
+    },
+    {
+      "id": "traditional-jam",
+      "name": "Traditional jam",
+      "aliases": [],
+      "sugarPercent": null,
+      "pacPerGram": 1.4,
+      "podPerGram": null,
+      "engineReady": false,
+      "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 75, "location": "Fruit label"},
+      "notes": "The source reports 50–60% sugar and a PAC value, but NotebookLM did not establish whether PAC is per gram of jam or sugar solids."
+    },
+    {
+      "id": "inulin",
+      "name": "Inulin",
+      "aliases": ["fructo-oligosaccharide", "fat replacer"],
+      "sugarPercent": null,
+      "pacPerGram": 0.0,
+      "podPerGram": null,
+      "engineReady": false,
+      "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 97, "location": "Inulin"},
+      "notes": "Included because the source explicitly says it does not increase PAC; it should be modeled as other solids, not as a balancing sugar."
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "status": "draft_pending_confirmation",
+  "nullPolicy": "null means not reported; it must not be interpreted as zero",
+  "fields": ["fatPercent", "sugarExcludingLactosePercent", "lactosePercent", "proteinPercent", "otherSolidsPercent", "totalSolidsPercent", "waterPercent"],
+  "ingredients": [
+    {
+      "id": "whole-milk",
+      "name": "Fresh pasteurized whole milk",
+      "aliases": ["milk", "whole milk"],
+      "status": "blocked_conflict",
+      "candidates": [
+        {
+          "values": {"fatPercent": 3.5, "sugarExcludingLactosePercent": null, "lactosePercent": 5, "proteinPercent": 3, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 18, "location": "Nutritional value"}
+        },
+        {
+          "values": {"fatPercent": 3.5, "sugarExcludingLactosePercent": null, "lactosePercent": 5, "proteinPercent": 3.5, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": 88},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 10, "location": "Fresh pasteurized milk"}
+        }
+      ],
+      "notes": "Protein conflicts between 3% and 3.5%. Part 2 p. 133 was reported as 1% lactose and is quarantined as probable table/OCR misalignment."
+    },
+    {
+      "id": "fresh-cream",
+      "name": "Fresh cream",
+      "aliases": ["cream"],
+      "status": "blocked_variant",
+      "candidates": [
+        {
+          "values": {"fatPercent": 35, "sugarExcludingLactosePercent": null, "lactosePercent": 3, "proteinPercent": 3, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 18, "location": "Nutritional value"}
+        },
+        {
+          "values": {"fatPercent": 38, "sugarExcludingLactosePercent": null, "lactosePercent": 3, "proteinPercent": 3, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 10, "location": "Cream"}
+        },
+        {
+          "values": {"fatPercent": 44, "sugarExcludingLactosePercent": null, "lactosePercent": null, "proteinPercent": null, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 10, "location": "Cream; double-cream variant"}
+        }
+      ],
+      "notes": "Worked examples use 35% fat and 3% lactose. Product labels may require custom variants."
+    },
+    {
+      "id": "skimmed-milk-powder",
+      "name": "Skimmed milk powder",
+      "aliases": ["SMP", "S.M.P"],
+      "status": "usable_with_missing_components",
+      "candidates": [
+        {
+          "values": {"fatPercent": null, "sugarExcludingLactosePercent": null, "lactosePercent": 55, "proteinPercent": 35, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 18, "location": "Nutritional value"}
+        }
+      ],
+      "notes": "Enough for source lactose/protein calculations but not for total-solids/water calculation."
+    },
+    {
+      "id": "butter",
+      "name": "Traditional butter",
+      "aliases": ["butter"],
+      "status": "usable_with_missing_components",
+      "candidates": [
+        {
+          "values": {"fatPercent": 82, "sugarExcludingLactosePercent": null, "lactosePercent": 0, "proteinPercent": 0, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 11, "location": "Butter"}
+        }
+      ],
+      "notes": "The source says all listed butter types contain no lactose or protein."
+    },
+    {
+      "id": "anhydrous-butter",
+      "name": "Anhydrous butter",
+      "aliases": ["100% fat butter"],
+      "status": "usable",
+      "candidates": [
+        {
+          "values": {"fatPercent": 100, "sugarExcludingLactosePercent": 0, "lactosePercent": 0, "proteinPercent": 0, "otherSolidsPercent": 0, "totalSolidsPercent": 100, "waterPercent": 0},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 11, "location": "Butter"}
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "egg-yolk",
+      "name": "Egg yolk",
+      "aliases": ["fresh yolk", "pasteurized yolk"],
+      "status": "usable_with_missing_components",
+      "candidates": [
+        {
+          "values": {"fatPercent": 32, "sugarExcludingLactosePercent": null, "lactosePercent": null, "proteinPercent": 8, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 18, "location": "Nutritional value"}
+        }
+      ],
+      "notes": "Insufficient source composition for full solids calculation."
+    },
+    {
+      "id": "cream-cheese",
+      "name": "Cream cheese",
+      "aliases": ["Robiola", "Philadelphia"],
+      "status": "blocked_conflict",
+      "candidates": [
+        {
+          "values": {"fatPercent": 31, "sugarExcludingLactosePercent": null, "lactosePercent": 2, "proteinPercent": 11, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 67, "location": "Nutritional value ingredients"}
+        },
+        {
+          "values": {"fatPercent": 30, "sugarExcludingLactosePercent": null, "lactosePercent": 3, "proteinPercent": null, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "pages": [54, 55], "location": "Cheesecake worked calculation"}
+        }
+      ],
+      "notes": "The composition table and worked example use different fat/lactose values."
+    },
+    {
+      "id": "mascarpone",
+      "name": "Mascarpone cheese",
+      "aliases": [],
+      "status": "usable_with_missing_components",
+      "candidates": [
+        {
+          "values": {"fatPercent": 42, "sugarExcludingLactosePercent": null, "lactosePercent": 3, "proteinPercent": null, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 59, "location": "Third fat — Mascarpone cheese"}
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "pistachio-paste",
+      "name": "Pistachio paste",
+      "aliases": ["pistachio"],
+      "status": "usable_with_missing_components",
+      "candidates": [
+        {
+          "values": {"fatPercent": 55, "sugarExcludingLactosePercent": null, "lactosePercent": null, "proteinPercent": null, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 67, "location": "Nutritional value ingredients"}
+        }
+      ],
+      "notes": "The source does not establish whether this is pure paste or a sweetened product."
+    },
+    {
+      "id": "hazelnut-paste",
+      "name": "Hazelnut paste",
+      "aliases": ["hazelnut"],
+      "status": "usable_with_missing_components",
+      "candidates": [
+        {
+          "values": {"fatPercent": 65, "sugarExcludingLactosePercent": null, "lactosePercent": null, "proteinPercent": null, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 67, "location": "Nutritional value ingredients"}
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "peanut-paste",
+      "name": "Peanut paste",
+      "aliases": ["peanut", "peanut butter"],
+      "status": "usable_with_missing_components",
+      "candidates": [
+        {
+          "values": {"fatPercent": 50, "sugarExcludingLactosePercent": null, "lactosePercent": null, "proteinPercent": null, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 67, "location": "Nutritional value ingredients"}
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "cocoa-10-12",
+      "name": "Cocoa powder 10–12",
+      "aliases": ["natural cocoa"],
+      "status": "blocked_incomplete_table",
+      "candidates": [
+        {
+          "values": {"fatPercent": 11, "sugarExcludingLactosePercent": null, "lactosePercent": null, "proteinPercent": null, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 67, "location": "Nutritional value ingredients"}
+        }
+      ],
+      "notes": "Part 2 p. 133 was reported as 10% sugar and 10% lactose, which is likely table/OCR misalignment and is not admitted as a candidate."
+    },
+    {
+      "id": "cocoa-22-24",
+      "name": "Cocoa powder 22–24",
+      "aliases": ["Dutch-process cocoa"],
+      "status": "usable_with_missing_components",
+      "candidates": [
+        {
+          "values": {"fatPercent": 23, "sugarExcludingLactosePercent": null, "lactosePercent": null, "proteinPercent": null, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 67, "location": "Nutritional value ingredients"}
+        }
+      ],
+      "notes": "NotebookLM also reported 15% protein from Part 2 p. 116; manually verify before adding."
+    },
+    {
+      "id": "whole-yogurt",
+      "name": "Whole yogurt",
+      "aliases": ["yogurt"],
+      "status": "requires_visual_verification",
+      "candidates": [
+        {
+          "values": {"fatPercent": 3.5, "sugarExcludingLactosePercent": null, "lactosePercent": 2.5, "proteinPercent": 3, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_2.pdf", "page": 116, "location": "Nutritional value"}
+        }
+      ],
+      "notes": "Part 2 is image-only through MCP raw content."
+    },
+    {
+      "id": "greek-yogurt",
+      "name": "Greek yogurt",
+      "aliases": [],
+      "status": "requires_visual_verification",
+      "candidates": [
+        {
+          "values": {"fatPercent": 5, "sugarExcludingLactosePercent": null, "lactosePercent": 2.5, "proteinPercent": 11, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_2.pdf", "page": 116, "location": "Nutritional value"}
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "white-chocolate",
+      "name": "White chocolate",
+      "aliases": [],
+      "status": "blocked_conflict",
+      "candidates": [
+        {
+          "values": {"fatPercent": 38, "sugarExcludingLactosePercent": 50, "lactosePercent": 5, "proteinPercent": 2, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_2.pdf", "page": 130, "location": "White chocolate composition"}
+        },
+        {
+          "values": {"fatPercent": 38, "sugarExcludingLactosePercent": 55, "lactosePercent": 5, "proteinPercent": 2, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_2.pdf", "page": 135, "location": "White Chocolate worked PAC calculation"}
+        }
+      ],
+      "notes": "The prose and worked PAC calculation conflict on sugar percentage."
+    },
+    {
+      "id": "cocoa-mass",
+      "name": "Cocoa mass",
+      "aliases": ["100% chocolate", "cocoa liquor"],
+      "status": "requires_visual_verification",
+      "candidates": [
+        {
+          "values": {"fatPercent": 50, "sugarExcludingLactosePercent": 0, "lactosePercent": 0, "proteinPercent": null, "otherSolidsPercent": 50, "totalSolidsPercent": 100, "waterPercent": 0},
+          "citation": {"source": "Gelato_Book_Part_2.pdf", "page": 131, "location": "Cocoa mass composition"}
+        }
+      ],
+      "notes": "Other solids are described as cocoa fiber/solids; protein allocation remains unclear."
+    },
+    {
+      "id": "dark-chocolate-70",
+      "name": "Dark chocolate 70%",
+      "aliases": [],
+      "status": "requires_visual_verification",
+      "candidates": [
+        {
+          "values": {"fatPercent": 45, "sugarExcludingLactosePercent": 30, "lactosePercent": 0, "proteinPercent": null, "otherSolidsPercent": 25, "totalSolidsPercent": 100, "waterPercent": 0},
+          "citation": {"source": "Gelato_Book_Part_2.pdf", "page": 132, "location": "Dark chocolate 70% composition diagram"}
+        }
+      ],
+      "notes": "A handwritten 8–10% value on p. 133 appears to be a recipe fat target, not ingredient fat; it is retained as a target conflict, not an ingredient candidate."
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "aliases": [],
+      "status": "blocked_semantics",
+      "candidates": [
+        {
+          "values": {"fatPercent": null, "sugarExcludingLactosePercent": 8, "lactosePercent": 0, "proteinPercent": null, "otherSolidsPercent": 1.6, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "pages": [75, 98], "location": "Fruit tables"}
+        }
+      ],
+      "notes": "The worked example calls the 8% value fructose; confirm whether the table means total sugar or fructose. Other solids include reported fiber/pectin."
+    },
+    {
+      "id": "lemon-juice",
+      "name": "Lemon juice",
+      "aliases": ["lemon"],
+      "status": "blocked_conflict",
+      "candidates": [
+        {
+          "values": {"fatPercent": null, "sugarExcludingLactosePercent": 6, "lactosePercent": 0, "proteinPercent": null, "otherSolidsPercent": 0, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "pages": [75, 104], "location": "Fruit table and Lemon Recipe"}
+        },
+        {
+          "values": {"fatPercent": 0, "sugarExcludingLactosePercent": 1.5, "lactosePercent": 0, "proteinPercent": null, "otherSolidsPercent": 0.3, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_2.pdf", "page": 204, "location": "Banana Sorbet table, as reported by NotebookLM"}
+        }
+      ],
+      "notes": "Potential product/source difference; Part 2 value requires visual verification."
+    },
+    {
+      "id": "passion-fruit",
+      "name": "Passion fruit",
+      "aliases": ["maracuja"],
+      "status": "blocked_conflict",
+      "candidates": [
+        {
+          "values": {"fatPercent": null, "sugarExcludingLactosePercent": 4.5, "lactosePercent": 0, "proteinPercent": null, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 98, "location": "Fruit dosage table"}
+        },
+        {
+          "values": {"fatPercent": 0, "sugarExcludingLactosePercent": 7.7, "lactosePercent": 0, "proteinPercent": null, "otherSolidsPercent": 1.4, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_2.pdf", "page": 206, "location": "Coconut and Passion Fruit table"}
+        }
+      ],
+      "notes": "Part 1 p. 75 OCR is illegible; values may represent different products or columns."
+    },
+    {
+      "id": "coconut-milk-17",
+      "name": "Coconut milk 17% fat",
+      "aliases": ["coconut milk"],
+      "status": "blocked_incomplete_table",
+      "candidates": [
+        {
+          "values": {"fatPercent": 17, "sugarExcludingLactosePercent": null, "lactosePercent": 0, "proteinPercent": null, "otherSolidsPercent": 6.3, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_2.pdf", "page": 206, "location": "Coconut and Passion Fruit table"}
+        }
+      ],
+      "notes": "Part 1 warns to check product labels for 15–20% added sugar."
+    },
+    {
+      "id": "neutro-creme",
+      "name": "Neutro creme",
+      "aliases": ["neutro", "stabilizers mix"],
+      "status": "blocked_composition_assumption",
+      "candidates": [
+        {
+          "values": {"fatPercent": null, "sugarExcludingLactosePercent": null, "lactosePercent": null, "proteinPercent": null, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "pages": [5, 18, 35], "location": "Stabilizers and worked examples"}
+        }
+      ],
+      "notes": "The source gives dosage but no composition. Treating it as 100% other solids would be an inference and is not encoded."
+    },
+    {
+      "id": "neutro-sorbetto",
+      "name": "Neutro sorbetto",
+      "aliases": ["fruit stabilizer mix"],
+      "status": "blocked_composition_assumption",
+      "candidates": [
+        {
+          "values": {"fatPercent": null, "sugarExcludingLactosePercent": null, "lactosePercent": null, "proteinPercent": null, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "pages": [97, 106], "location": "Stabilizers fruit / Lemon Recipe"}
+        }
+      ],
+      "notes": "The source gives usage guidance and a 15 g worked dosage but no composition."
+    },
+    {
+      "id": "citric-acid",
+      "name": "Citric acid",
+      "aliases": [],
+      "status": "blocked_composition_assumption",
+      "candidates": [
+        {
+          "values": {"fatPercent": 0, "sugarExcludingLactosePercent": 0, "lactosePercent": 0, "proteinPercent": 0, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_2.pdf", "page": 115, "location": "Yogurt gelato"}
+        }
+      ],
+      "notes": "The source reports dosage but not solids allocation or PAC/POD."
+    },
+    {
+      "id": "inulin",
+      "name": "Inulin",
+      "aliases": ["fructo-oligosaccharide", "fat replacer"],
+      "status": "blocked_composition_assumption",
+      "candidates": [
+        {
+          "values": {"fatPercent": 0, "sugarExcludingLactosePercent": null, "lactosePercent": 0, "proteinPercent": null, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 97, "location": "Inulin"}
+        }
+      ],
+      "notes": "The source says inulin adds solids and does not add fat or PAC, but does not explicitly state a 100% solids composition."
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "aliases": ["H2O"],
+      "status": "usable",
+      "candidates": [
+        {
+          "values": {"fatPercent": 0, "sugarExcludingLactosePercent": 0, "lactosePercent": 0, "proteinPercent": 0, "otherSolidsPercent": 0, "totalSolidsPercent": 0, "waterPercent": 100},
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "pages": [7, 36], "location": "General parameters and final correction"}
+        }
+      ],
+      "notes": null
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "aliases": ["Himalayan salt", "raw salt", "Maldon salt"],
+      "status": "blocked_composition_assumption",
+      "candidates": [
+        {
+          "values": {"fatPercent": 0, "sugarExcludingLactosePercent": 0, "lactosePercent": 0, "proteinPercent": 0, "otherSolidsPercent": null, "totalSolidsPercent": null, "waterPercent": null},
+          "pacPerGram": 4,
+          "citation": {"source": "Gelato_Book_Part_1.pdf", "page": 40, "location": "Hymalaian salt / Salted Caramel"}
+        }
+      ],
+      "notes": "Worked examples assign PAC 4 per gram. Solids allocation is not explicitly stated."
+    }
+  ],
+  "quarantinedReports": [
+    {
+      "item": "Whey protein",
+      "reportedValues": {"lactosePercent": 55, "proteinPercent": 80},
+      "citation": {"source": "Gelato_Book_Part_2.pdf", "page": 133, "location": "Nutritional value"},
+      "reason": "Values sum beyond 100%, indicating a likely visual-table column alignment error."
+    },
+    {
+      "item": "Banana",
+      "reportedValues": {"fatPercent": 0.3, "sugarExcludingLactosePercent": 56, "otherSolidsPercent": 17.5},
+      "citation": {"source": "Gelato_Book_Part_2.pdf", "page": 204, "location": "Banana Sorbet table"},
+      "reason": "The reported values are likely recipe weights or misaligned columns, not ingredient composition."
+    }
+  ]
+}

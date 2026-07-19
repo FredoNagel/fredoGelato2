@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "status": "draft_pending_confirmation",
+  "batchBasisGrams": 1000,
+  "families": [
+    {
+      "id": "general-gelato",
+      "name": "General gelato mix",
+      "engineReady": true,
+      "targets": {
+        "fatPercent": {"min": 7, "max": 12},
+        "sugarsPercent": {"min": 16, "max": 23},
+        "lactosePercent": {"min": 4, "max": 6},
+        "proteinPercent": {"min": 3, "max": 5},
+        "otherSolidsPercent": {"min": 0.5, "max": 7},
+        "totalSolidsPercent": {"min": 40, "max": 44},
+        "waterPercent": {"min": 56, "max": 60},
+        "pac": {"scoop": {"min": 270, "max": 300}, "spatula": {"min": 310, "max": 340}},
+        "pod": null
+      },
+      "citations": [
+        {"source": "Gelato_Book_Part_1.pdf", "page": 7, "location": "General parameters Gelato mix"},
+        {"source": "Gelato_Book_Part_1.pdf", "page": 34, "location": "2 PAC"}
+      ]
+    },
+    {
+      "id": "milk-base",
+      "name": "Milk base / Fior di latte",
+      "engineReady": false,
+      "targets": {
+        "fatPercent": {"candidates": [{"min": 7, "max": 12, "citationPage": 7}, {"min": 8, "max": 12, "citationPage": 32}]},
+        "lactosePercent": {"min": 4, "max": 6, "recommended": 5},
+        "pac": {"scoop": {"min": 270, "max": 300}, "spatula": {"min": 310, "max": 340}},
+        "pod": null
+      },
+      "rules": ["Start basic recipes with 500–600 g whole milk", "Use cream as compensation fat", "Complete small mass differences with milk and larger differences with water"],
+      "citations": [
+        {"source": "Gelato_Book_Part_1.pdf", "pages": [32, 33, 34, 36], "location": "Fior di latte worked method"}
+      ]
+    },
+    {
+      "id": "nuts",
+      "name": "Nut gelato",
+      "engineReady": false,
+      "targets": {"fatPercent": {"recommended": 9}, "lactosePercent": {"recommended": 5}, "pac": {"spatulaExample": 330}, "pod": null},
+      "rules": ["Use nut paste and cream without milk in the source example", "Complete with water", "Avoid glucose syrup for fiber/starch-rich nut recipes"],
+      "citations": [{"source": "Gelato_Book_Part_1.pdf", "pages": [48, 49, 50, 51], "location": "Salted Pistachio"}]
+    },
+    {
+      "id": "cocoa-milk",
+      "name": "Cocoa / classic chocolate with milk",
+      "engineReady": false,
+      "targets": {"fatPercent": {"recommended": 10}, "lactosePercent": {"recommended": 5}, "pac": {"minimumReported": 320, "spatulaExample": 340}, "pod": null},
+      "rules": ["Use fructose for softness", "Use high-temperature cocoa process"],
+      "citations": [{"source": "Gelato_Book_Part_1.pdf", "pages": [47, 64, 65, 66, 67], "location": "Cocoa powder and Classic Chocolate"}]
+    },
+    {
+      "id": "cream-cheese",
+      "name": "Cream cheese / cheesecake",
+      "engineReady": false,
+      "targets": {"fatPercent": {"recommended": 10}, "lactosePercent": {"recommended": 5}, "pac": {"spatulaExample": 340}, "pod": null},
+      "rules": ["Initial fat/milk ingredients should not exceed 800 g", "Avoid glucose syrup", "Add lemon after pasteurization"],
+      "citations": [{"source": "Gelato_Book_Part_1.pdf", "pages": [46, 54, 55, 56, 57], "location": "Cream Cheese / Cheesecake"}]
+    },
+    {
+      "id": "fruit-milk-acid",
+      "name": "Acid fruit with milk",
+      "engineReady": false,
+      "targets": {"fatPercent": {"min": 6, "max": 9}, "pac": {"min": 280, "max": 320}, "pod": null},
+      "rules": ["Use 250–300 g milk/kg", "Use glucose syrup", "Do not pasteurize acid fruit with milk"],
+      "citations": [{"source": "Gelato_Book_Part_1.pdf", "pages": [71, 74], "location": "Milk base fruits"}]
+    },
+    {
+      "id": "fruit-milk-pulp",
+      "name": "Pulp fruit with milk",
+      "engineReady": false,
+      "targets": {"fatPercent": {"min": 6, "max": 9}, "pac": {"candidates": [{"min": 330, "max": 380, "citationPage": 74}, {"min": 350, "max": 380, "citationPage": 18, "kind": "handwritten"}]}, "pod": null},
+      "rules": ["Use 250–300 g milk/kg", "Avoid glucose syrup because fruit supplies fiber"],
+      "citations": [{"source": "Gelato_Book_Part_1.pdf", "pages": [18, 71, 74], "location": "PAC note and Milk base fruits"}]
+    },
+    {
+      "id": "sorbet-acid-juice",
+      "name": "Acid-juice sorbet",
+      "engineReady": false,
+      "targets": {"fatPercent": {"min": 0, "max": 0}, "totalSugarSolidsPercent": {"min": 24, "max": 32}, "pac": {"min": 330, "max": 350}, "pod": null},
+      "rules": ["Use cold process", "Use 40–50°C water to dissolve sugars", "Use the maximum permitted glucose syrup for fruit without fiber"],
+      "citations": [{"source": "Gelato_Book_Part_1.pdf", "pages": [96, 97, 101, 104, 105], "location": "Fruit Sorbet / Lemon Recipe"}]
+    },
+    {
+      "id": "sorbet-medium-fiber",
+      "name": "Medium-fiber sorbet",
+      "engineReady": false,
+      "targets": {"fatPercent": {"min": 0, "max": 0}, "totalSugarSolidsPercent": {"min": 24, "max": 32}, "pac": {"min": 350, "max": 380}, "pod": null},
+      "rules": ["Dry glucose syrup maximum 30 g/kg as reported"],
+      "citations": [{"source": "Gelato_Book_Part_1.pdf", "pages": [96, 97, 101], "location": "Fruit Sorbet"}]
+    },
+    {
+      "id": "sorbet-high-fiber",
+      "name": "High-fiber sorbet",
+      "engineReady": false,
+      "targets": {"fatPercent": {"min": 0, "max": 0}, "totalSugarSolidsPercent": {"min": 24, "max": 32}, "pac": {"min": 380, "max": 400}, "pod": null},
+      "rules": ["Reduce or omit glucose syrup as fiber increases"],
+      "citations": [{"source": "Gelato_Book_Part_1.pdf", "pages": [96, 97], "location": "Fruit Sorbet"}]
+    },
+    {
+      "id": "yogurt",
+      "name": "Yogurt gelato",
+      "engineReady": false,
+      "targets": {"fatPercent": {"min": 2, "max": 5}, "proteinPercent": {"max": 5}, "totalSolidsPercent": {"min": 40, "max": 42}, "pac": {"general": {"min": 270, "max": 340}, "scoop": {"min": 280, "max": 320}, "spatula": {"min": 330, "max": 360}}, "serviceTemperatureC": {"min": -14, "max": -12}, "pod": null},
+      "rules": ["Prefer hot process", "Whole yogurt 550–700 g/kg", "Greek yogurt 350–450 g/kg"],
+      "citations": [{"source": "Gelato_Book_Part_2.pdf", "pages": [114, 115, 119], "location": "Yogurt gelato tables"}]
+    },
+    {
+      "id": "white-chocolate",
+      "name": "White chocolate",
+      "engineReady": false,
+      "targets": {"fatPercent": {"min": 8, "max": 12, "recommended": 10}, "lactosePercent": {"min": 4, "max": 6, "recommended": 5}, "pac": {"scoop": {"min": 270, "max": 300}, "spatula": {"min": 310, "max": 340}}, "pod": null},
+      "rules": ["Avoid milk for stronger chocolate taste", "Use glucose syrup", "Chocolate dosage maximum 150 g/kg with other flavors or 220 g/kg plain"],
+      "citations": [{"source": "Gelato_Book_Part_2.pdf", "pages": [130, 134, 135], "location": "White chocolate"}]
+    },
+    {
+      "id": "dark-chocolate-vegan",
+      "name": "Dark / vegan dark chocolate",
+      "engineReady": false,
+      "targets": {"fatPercent": {"candidates": [{"min": 8, "max": 14, "citationPage": 132}, {"min": 8, "max": 10, "citationPage": 133, "kind": "handwritten"}]}, "totalSolidsPercent": {"candidates": [{"min": 43, "max": 50, "citationPage": 132}, {"min": 44, "max": 50, "citationPage": 133, "kind": "handwritten"}]}, "pac": {"min": 370, "max": 420, "recommended": 400}, "pod": null},
+      "rules": ["Use fructose rather than glucose syrup", "Heat cocoa-fiber preparation to 80°C"],
+      "citations": [{"source": "Gelato_Book_Part_2.pdf", "pages": [132, 133, 138, 139, 140], "location": "Dark chocolate and worked example"}]
+    },
+    {
+      "id": "unbalanced-classic-base",
+      "name": "Unbalance mixture for classic method",
+      "engineReady": false,
+      "targets": {"fatPercent": {"min": 3, "max": 4, "recommended": 3.5}, "pac": {"min": 270, "max": 340}, "baseBatchGrams": 800, "flavorCompletionGrams": 200, "pod": null},
+      "rules": ["Store the base up to 72 hours at +4°C"],
+      "citations": [{"source": "Gelato_Book_Part_2.pdf", "pages": [144, 145, 146, 147], "location": "Unbalance mixture"}]
+    },
+    {
+      "id": "rice-base",
+      "name": "Rice-base milk gelato",
+      "engineReady": false,
+      "targets": {"ricePasteGramsPerKg": {"min": 300, "max": 350}, "blackVenusRiceGramsPerKg": {"min": 200, "max": 250}, "pod": null},
+      "rules": ["Reduce stabilizer 50%", "Add rice paste at end of freezing and churn 1–2 minutes"],
+      "citations": [{"source": "Gelato_Book_Part_2.pdf", "pages": [155, 156], "location": "Base milk rice gelato"}]
+    },
+    {
+      "id": "infusion-milk",
+      "name": "Milk-base infusion",
+      "engineReady": false,
+      "targets": {"fatPercent": {"min": 7, "max": 9}, "pac": {"min": 270, "max": 340}, "pod": null},
+      "rules": ["Do not exceed 9% fat", "Use 1–2% inulin where specified"],
+      "citations": [{"source": "Gelato_Book_Part_2.pdf", "pages": [161, 162, 163], "location": "Base milk and infusions"}]
+    },
+    {
+      "id": "infusion-sorbet",
+      "name": "Sorbet infusion",
+      "engineReady": false,
+      "targets": {"pac": {"min": 340, "max": 380}, "pod": null},
+      "rules": ["Hot infusion water 90°C or cold infusion 1–4 days", "Hydrolyzed vegetable protein 0.5–1% for overrun"],
+      "citations": [{"source": "Gelato_Book_Part_2.pdf", "pages": [161, 166, 167], "location": "Sorbet infusions"}]
+    }
+  ],
+  "globalConflicts": [
+    {"dimension": "waterPercent", "values": ["56–60% at Part 1 p. 7", "55–60% in text at Part 1 p. 4"]},
+    {"dimension": "podTarget", "values": [], "reason": "No family POD target range was found."},
+    {"dimension": "serviceTemperatureC", "values": ["Printed as 12–14°C in one NotebookLM response", "Source production guidance consistently reports −12 to −14°C"], "reason": "Confirm missing minus signs in image tables."}
+  ]
+}
